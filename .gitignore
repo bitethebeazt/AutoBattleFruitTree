@@ -1,0 +1,7 @@
+# Backup-filer (git gemmer i forvejen alle versioner)
+*.backup.html
+*.bak
+# Systemfiler
+.DS_Store
+Thumbs.db
+desktop.ini
